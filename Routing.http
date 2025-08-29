@@ -1,0 +1,27 @@
+@Routing_HostAddress = http://localhost:5195
+
+GET {{Routing_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+POST {{Routing_HostAddress}}/echo
+Content-Type: application/json
+
+{
+    "date": "2023-10-01",
+    "temperatureC": 25,
+    "summary": "Warm"
+}
+
+###
+PUT {{Routing_HostAddress}}/update/1
+Content-Type: application/json
+
+{
+    "date": "2023-10-01",
+    "temperatureC": 25,
+    "summary": "Warm"
+}
+
+###
+DELETE {{Routing_HostAddress}}/delete/1
